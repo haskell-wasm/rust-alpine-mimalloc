@@ -2,7 +2,7 @@
 
 set -eu
 
-MIMALLOC_VERSION=3.5.4
+MIMALLOC_VERSION=3.7.1
 
 cd /tmp
 

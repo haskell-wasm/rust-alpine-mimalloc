@@ -41,5 +41,5 @@ jobs:
             --workdir /workspace \
             rust:alpine-mimalloc \
             /workspace/test.sh
-          MIMALLOC_VERBOSE=1 ./bin/names
-          file ./bin/names
+          MIMALLOC_VERBOSE=1 ./bin/petname
+          file ./bin/petname
